@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+aio-pika
+alembic
+pydantic-settings
+dependency-injector
+pytest
+httpx
